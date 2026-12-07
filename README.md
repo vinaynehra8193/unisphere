@@ -101,3 +101,7 @@ Developed as an HTML and CSS college project.
 ---
 
 ⭐ If you like this project, consider giving the repository a star!
+
+
+Developer 1: Vinay Nehra
+Developer 2: Pragati Nigam
